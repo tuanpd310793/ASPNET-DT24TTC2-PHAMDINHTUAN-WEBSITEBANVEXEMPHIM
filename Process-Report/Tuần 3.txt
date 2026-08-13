@@ -1,0 +1,13 @@
+Khởi tạo dự án: Tạo project ASP.NET Core MVC (phiên bản .NET 6 hoặc 8).
+
+Kết nối dữ liệu: Cài đặt Entity Framework Core (EF Core) và cấu hình chuỗi kết nối để giao tiếp với SQL Server.
+
+Xây dựng Controller & Action:
+
+MovieController: Hiển thị danh sách phim, chi tiết phim và lịch chiếu tương ứng.
+
+BookingController: Xử lý logic tải sơ đồ ghế của suất chiếu, nhận dữ liệu ghế khách chọn và tạo đơn hàng (Ticket).
+
+AccountController: Đăng nhập, đăng ký tài khoản.
+
+AdminController: Quản trị viên thêm/sửa/xóa Phim, xếp Lịch chiếu cho các phòng

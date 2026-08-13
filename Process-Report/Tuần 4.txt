@@ -1,0 +1,9 @@
+Công việc thực hiện:
+
+Trang chủ: Banner carousel các phim hot, danh sách tab chia thành "Phim đang chiếu" và "Phim sắp chiếu".
+
+Giao diện chọn ghế (Quan trọng): Xây dựng sơ đồ phòng chiếu trực quan. Sử dụng CSS/JS để phân biệt màu sắc các trạng thái ghế: Ghế trống (có thể chọn), Ghế đang chọn, và Ghế đã bán (disabled).
+
+Giao diện thanh toán: Form xác nhận lại thông tin vé (Tên phim, rạp, suất chiếu, danh sách ghế, tổng tiền) trước khi chốt đặt.
+
+Responsive: Tối ưu hóa sơ đồ chọn ghế để hiển thị mượt mà trên màn hình điện thoại di động.

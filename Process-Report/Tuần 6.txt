@@ -1,0 +1,13 @@
+Công việc thực hiện:
+
+Viết báo cáo đồ án (Documentation):
+
+Chương 1: Khảo sát quy trình bán vé rạp chiếu phim và mục tiêu đề tài.
+
+Chương 2: Cơ sở lý thuyết về ASP.NET Core MVC, Entity Framework Core và SQL Server.
+
+Chương 3: Phân tích thiết kế hệ thống (Trình bày sơ đồ Use Case, ERD).
+
+Chương 4: Giao diện và kết quả thực hiện chức năng đặt vé cơ bản.
+
+Kết luận: Những gì làm được, chưa làm được và hướng phát triển.

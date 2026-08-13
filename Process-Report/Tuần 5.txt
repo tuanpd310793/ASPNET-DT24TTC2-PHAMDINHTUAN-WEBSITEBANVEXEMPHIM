@@ -1,0 +1,9 @@
+Công việc thực hiện:
+
+Kiểm thử logic đặt ghế: Đảm bảo hệ thống bắt lỗi và không cho phép hai người dùng khác nhau đặt trùng một ghế trong cùng một suất chiếu.
+
+Kiểm tra luồng người dùng: Test quy trình từ lúc khách vào web -> chọn phim -> chọn suất -> chọn ghế -> chốt vé -> xem lại vé đã đặt.
+
+Kiểm tra CSDL: Xác minh dữ liệu bảng Tickets được lưu đúng sau khi đặt vé thành công.
+
+Sửa lỗi: Tinh chỉnh các lỗi giao diện, lỗi tính toán tổng tiền vé, và tối ưu tốc độ load danh sách phim.

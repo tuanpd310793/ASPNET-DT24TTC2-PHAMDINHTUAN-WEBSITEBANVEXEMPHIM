@@ -1,0 +1,12 @@
+Phân tích và xác định yêu cầu (Tuần 1)
+Công việc thực hiện:
+
+Khảo sát nghiệp vụ: Tìm hiểu quy trình xem lịch chiếu, chọn vị trí ghế ngồi và đặt vé tại rạp chiếu phim.
+
+Mục tiêu hệ thống: Xây dựng website ASP.NET Core MVC đáp ứng các chức năng bán vé cơ bản, giúp khách hàng mua vé trực tuyến và rạp quản lý được suất chiếu, chỗ ngồi.
+
+Đối tượng người dùng: Khách hàng (xem phim, đặt vé) và Quản trị viên (quản lý phim, lịch chiếu, đơn hàng).
+
+Phân tích chức năng cơ bản: Xem danh sách phim (đang chiếu, sắp chiếu), xem chi tiết phim, chọn suất chiếu, chọn ghế, đặt vé, quản lý (CRUD) danh mục phim và lịch chiếu.
+
+Tài liệu: Soạn thảo tài liệu đặc tả yêu cầu

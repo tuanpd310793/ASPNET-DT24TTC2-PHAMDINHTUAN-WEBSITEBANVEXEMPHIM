@@ -1,0 +1,13 @@
+Thiết kế cơ sở dữ liệu SQL Server:
+
+Movies: ID, Tên phim, Đạo diễn, Thời lượng, Hình ảnh, Mô tả, Thể loại, Trạng thái.
+
+Rooms: ID, Tên phòng chiếu, Tổng số ghế.
+
+Showtimes: ID, MovieID, RoomID, Thời gian chiếu, Giá vé.
+
+Seats: ID, RoomID, Số ghế (VD: A1, A2), Hàng, Cột.
+
+Tickets/Bookings: ID, UserID, ShowtimeID, SeatID, Tổng tiền, Ngày đặt, Trạng thái.
+
+Users: Thông tin tài khoản đăng nhập của khách và Admin.
